@@ -1229,3 +1229,48 @@ footer {
   .hero-content h1 { font-size: 30px; }
   .awards-grid { grid-template-columns: 1fr; }
 }
+
+/* ══ HOMEPAGE SECTIONS: hero question, section intros, talk photos, event lists ══ */
+/* "What brings you here?" in the hero. Each answer jumps to the part of the page it needs. */
+.hero-desc { margin-bottom: 28px; }
+.brings { font-family: var(--font); font-size: clamp(26px, 2.9vw, 36px); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; color: var(--navy); margin: 0 0 12px; }
+.brings-list { list-style: none; display: grid; gap: 2px; }
+.brings-list a { display: grid; grid-template-columns: 18px minmax(0, 1fr); align-items: center; gap: 12px; padding: 7px 0; font-size: clamp(17px, 1.5vw, 20px); font-weight: 600; line-height: 1.25; color: var(--navy); }
+.brings-list i { width: 18px; height: 18px; background: var(--c); transition: transform 0.2s ease; }
+.brings-list span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: rgba(26, 39, 68, 0.3); }
+.brings-list a:hover i, .brings-list a:focus-visible i { transform: translateX(5px); }
+.brings-list a:hover span { text-decoration-color: var(--navy); }
+.builds-intro { color: var(--text); max-width: none; }
+.builds-after { margin-top: 40px; font-size: 18px; }
+.builds-after a { color: var(--coral); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.builds-intro a { color: var(--coral); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+/* Speaking: photos first, then the list of talks. Add more .talk-photo figures as photos arrive. */
+.talk-photos { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 20px; margin-bottom: 48px; }
+.talk-photo { position: relative; margin: 0; border-radius: var(--radius-lg); overflow: hidden; background: var(--navy); min-height: 0; }
+.talk-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.talk-photo--lead, .talk-photo--wide { aspect-ratio: 16 / 9; }
+.talk-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 20px 14px; background: linear-gradient(to top, rgba(26, 39, 68, 0.9), rgba(26, 39, 68, 0)); color: #fff; font-size: 15px; font-weight: 700; line-height: 1.4; }
+.talk-question { margin: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 28px; border-radius: var(--radius-lg); background: var(--navy); color: #fff; }
+.talk-question p { font-size: clamp(19px, 1.75vw, 25px); font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+.talk-question cite { font-size: 13px; font-style: normal; font-weight: 600; color: #FFC107; }
+@media (max-width: 768px) {
+  .talk-photos { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 36px; }
+  .talk-photo { aspect-ratio: 16 / 10; }
+}
+/* Two-column list of talks or training sessions: name, then what it was. */
+.event-list { list-style: none; margin: 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; border-top: 2px solid var(--border); }
+.event-list li { display: flex; flex-direction: column; gap: 3px; padding: 16px 0; border-bottom: 1px solid var(--border); }
+.event-list strong { font-size: 16px; font-weight: 700; color: var(--coral); }
+.event-list span { font-size: 15px; line-height: 1.5; color: var(--text); }
+.training .case-studies { margin-bottom: 40px; }
+.training .event-list { margin-bottom: 0; }
+@media (max-width: 768px) { .event-list { grid-template-columns: minmax(0, 1fr); } }
+.training { background: var(--white); }
+.training .work-inner h2 { margin-bottom: 16px; }
+.section-intro { max-width: none; margin-bottom: 14px; font-size: 18px; line-height: 1.7; color: var(--text); }
+.section-intro:last-of-type { margin-bottom: 44px; }
+.speaking .section-intro:last-of-type { margin-bottom: 32px; }
+.work-inner h2:has(+ .section-intro), .speaking-inner h2:has(+ .section-intro) { margin-bottom: 16px; }
+.training .speaking-also { margin-top: 32px; }
+.work h2, .builds h2, .speaking h2, .reviews h2 { margin-top: 0; }
+@media (prefers-reduced-motion: reduce) { .brings-list i { transition: none; } }

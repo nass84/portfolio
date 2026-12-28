@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
 
@@ -17,9 +17,10 @@
   <a href="/" class="nav-logo">Becki Floyd</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#builds">Builds</a></li>
+    <li><a href="#work">Design</a></li>
+    <li><a href="#training">Training</a></li>
     <li><a href="#speaking">Speaking</a></li>
+    <li><a href="#builds">Websites</a></li>
     <li><a href="#contact" class="nav-cta">Get in touch</a></li>
   </ul>
   <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
@@ -31,9 +32,10 @@
 <div class="mobile-menu" id="mobile-menu">
   <ul>
     <li><a href="#about">About</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#builds">Builds</a></li>
+    <li><a href="#work">Design</a></li>
+    <li><a href="#training">Training</a></li>
     <li><a href="#speaking">Speaking</a></li>
+    <li><a href="#builds">Websites</a></li>
     <li><a href="#contact">Get in touch</a></li>
   </ul>
 </div>
@@ -47,10 +49,15 @@
       </div>
     </div>
     <div class="hero-content">
-      <p class="hero-eyebrow">UX Designer</p>
       <h1>BECKI FLOYD</h1>
       <p class="hero-desc">Award-winning UX designer &amp; AI trainer bridging human-centred design with AI-powered delivery.</p>
-      <a href="#about" class="btn-primary">Find out more &darr;</a>
+      <h2 class="brings" id="brings">What brings you here?</h2>
+      <ul class="brings-list" aria-labelledby="brings">
+        <li><a href="#work" style="--c: var(--coral)"><i></i><span>I need a designer for an AI product</span></a></li>
+        <li><a href="#training" style="--c: var(--navy)"><i></i><span>My team needs to learn AI</span></a></li>
+        <li><a href="#speaking" style="--c: #FFC107"><i></i><span>I&rsquo;m looking for a speaker</span></a></li>
+        <li><a href="#builds" style="--c: var(--orange)"><i></i><span>I need a website for my business</span></a></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -58,10 +65,6 @@
 <!-- ABOUT -->
 <section class="about" id="about">
   <div class="about-inner">
-    <div class="about-top">
-      <span class="accent-bar"></span>
-      <p class="section-label">About me</p>
-    </div>
     <div class="about-main">
       <div class="about-content">
         <p>I started at Citizens Advice as their youngest ever advisor. Nearly two decades helping people through debt, housing, and crisis showed me the same thing every time: the systems meant to help people were letting them down. I moved into UX because design can change that.</p>
@@ -122,9 +125,8 @@
 <!-- CASE STUDIES -->
 <section class="work" id="work">
   <div class="work-inner">
-    <span class="accent-bar"></span>
-    <p class="section-label">Selected work</p>
-    <h2>Case studies</h2>
+    <h2>Design</h2>
+    <p class="section-intro">I&rsquo;m the only designer on Compass, Voxpopme&rsquo;s AI research partner, so nothing is someone else&rsquo;s job. I designed the conversation, wrote the microcopy and worked out what people see while the AI is thinking. I keep pace with a team that builds with AI, because my own process runs on agents and written skills that turn out production-ready work. And I spent nearly two decades at Citizens Advice before I designed anything, so I start with the person who is stuck.</p>
 
     <div class="case-studies">
       <a href="compass.html" class="case-card">
@@ -132,9 +134,6 @@
           <img src="images/Compass-case-study.jpeg" alt="Designing Compass, an agentic AI research partner" style="object-fit:cover" />
         </div>
         <div class="case-info">
-          <div class="case-tags">
-            <span>Agentic AI Product</span>
-          </div>
           <h3>Designing Compass, an AI research partner people keep coming back to.</h3>
           <p>As Voxpopme's sole designer, I shaped every layer of an agentic AI product, from the conversational interface to the microcopy and the loading states. In its first enterprise month, most users came back without being prompted.</p>
           <span class="case-link">Read case study</span>
@@ -146,9 +145,6 @@
           <img src="images/bitmoji-books.png" alt="Redefining what one designer can ship with Claude" style="object-fit:contain;padding:32px" />
         </div>
         <div class="case-info">
-          <div class="case-tags">
-            <span>AI-Augmented Design</span>
-          </div>
           <h3>How one designer keeps pace with a team building at AI speed.</h3>
           <p>Joining a team already building with AI, I rebuilt my process around agents and written skills that generate production-ready work. One designer, operating at the scale of a team.</p>
           <span class="case-link">Read case study</span>
@@ -160,28 +156,89 @@
           <img src="images/bitmoji-parliament.png" alt="MATCH: built in 48 hours, taken to Parliament" style="object-fit:cover" />
         </div>
         <div class="case-info">
-          <div class="case-tags">
-            <span>Local Government Hackathon</span>
-          </div>
           <h3>MATCH: built in 48 hours, taken to Parliament.</h3>
           <p>An AI tool that matches people facing homelessness to safe accommodation. We won the hackathon and I was invited to present it to MPs, and every design decision was grounded in research with people who've lived it.</p>
           <span class="case-link">Read case study</span>
         </div>
       </a>
 
+    </div>
+  </div>
+</section>
+
+<!-- AI TRAINING -->
+<section class="work training" id="training">
+  <div class="work-inner">
+    <h2>AI training</h2>
+    <p class="section-intro">If you work in a charity, an NHS team, or any organisation running on not enough, you do not need more to learn. You need the heavy lifting done so you can focus on what only humans can do. I started by training one NHS team. That grew into a volunteer programme, and more than 1,000 people across healthcare, government and charities have now been through it. Before tech I spent nearly two decades at Citizens Advice, so I know what a team running on not enough looks like from the inside.</p>
+
+    <div class="case-studies">
       <a href="nhs.html" class="case-card">
         <div class="case-image">
           <img src="images/bitmoji-ai.png" alt="AI training and adoption in the NHS" style="object-fit:contain;padding:32px" />
         </div>
         <div class="case-info">
-          <div class="case-tags">
-            <span>AI Adoption</span>
-          </div>
           <h3>From one NHS team to over 1,000 people trained.</h3>
           <p>What began with designing for children in hospital became a mission to modernise how the NHS works. Training one team grew into a volunteer programme that has since upskilled thousands across healthcare, government and charities.</p>
           <span class="case-link">Read case study</span>
         </div>
       </a>
+    </div>
+
+    <ul class="event-list" aria-label="Training sessions">
+      <li><strong>NHS Education for Scotland</strong><span>Custom GPTs and AI presentations for the CEO&rsquo;s admin team</span></li>
+      <li><strong>NHS UX and Information Governance</strong><span>Using AI tools in an ethical, data-safe way</span></li>
+      <li><strong>Barnardos</strong><span>Charity vibe coding session</span></li>
+      <li><strong>Anawim</strong><span>Charity vibe coding session</span></li>
+      <li><strong>The Luca Foundation</strong><span>AI tools tailored to their day-to-day work</span></li>
+      <li><strong>JW3</strong><span>A beginners&rsquo; guide to AI tools</span></li>
+      <li><strong>School of Code</strong><span>Five sessions on UX and AI for the UX summer school</span></li>
+      <li><strong>ElevatHER</strong><span>Building a mentoring website live with AI and vibe coding</span></li>
+      <li><strong>Product Leaders Lab</strong><span>AI tools that make product leaders more efficient</span></li>
+      <li><strong>Women in GovTech</strong><span>My UX process with AI tools and vibe coding</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- SPEAKING -->
+<section class="speaking" id="speaking">
+  <div class="speaking-inner">
+    <h2>Speaking</h2>
+    <p class="section-intro">I talk about what happens to design when developers can build in minutes, and where AI fits in user-centred work. I&rsquo;ve done it on the main stage at One Tech World, for 300 people at an NHS All Hands, and in Parliament for MPs. I design an AI product every day, so each talk is built on the latest changes in AI and what UX teams are doing differently to keep up.</p>
+
+    <div class="talk-photos">
+      <figure class="talk-photo talk-photo--lead">
+        <img src="images/photo-stage.jpg" alt="Becki presenting at Tech Mids in a cinema, beside a slide that reads: When AI can build in minutes, how does UX keep up with developers powered by it?" loading="lazy" />
+        <figcaption>Tech Mids</figcaption>
+      </figure>
+      <blockquote class="talk-question">
+        <p>When AI can build in minutes, how does UX keep up with developers powered by it?</p>
+        <cite>The question my talk starts with</cite>
+      </blockquote>
+      <figure class="talk-photo talk-photo--wide">
+        <img src="images/speaking-ux-scotland.jpg" alt="Becki speaking at a lectern to a full room at UX Scotland" loading="lazy" />
+        <figcaption>UX Scotland</figcaption>
+      </figure>
+      <figure class="talk-photo">
+        <img src="images/match-stage.jpeg" alt="Becki and the MATCH team presenting on stage to a full auditorium at the Think Tank" loading="lazy" />
+        <figcaption>GOV.UK Homeless Hackathon, Think Tank</figcaption>
+      </figure>
+    </div>
+
+    <ul class="event-list" aria-label="Talks">
+      <li><strong>UK Parliament</strong><span>Presented our winning homeless prototype to MPs</span></li>
+      <li><strong>One Tech World</strong><span>Main stage: Future of UX, designing at the speed of AI</span></li>
+      <li><strong>Tech Mids</strong><span>Three years running: 2024, 2025 and 2026</span></li>
+      <li><strong>ShropGeek</strong><span>Designing at the speed of AI powered developers, to a sold-out room</span></li>
+      <li><strong>NHS All Hands</strong><span>Women in tech and AI productivity, for 300+ people</span></li>
+      <li><strong>UX Scotland</strong><span>AI for user-centred design, for 100+ people</span></li>
+      <li><strong>GOV.UK Homeless Hackathon</strong><span>Presented our winning prototype to hundreds at the Think Tank</span></li>
+      <li><strong>Black Country Research Celebration</strong><span>Patient journey insights, for 200+ healthcare professionals</span></li>
+      <li><strong>BrUXm</strong><span>Love by Design: using AI to design better dating apps</span></li>
+      <li><strong>Women in Tech Birmingham</strong><span>User-centred design using AI tools</span></li>
+    </ul>
+    <div class="speaking-also">
+      <p><a href="https://docs.google.com/document/d/10M9xsHGH_og2JIDMyWuS3mm92mXUmKn-/edit" target="_blank" rel="noopener" style="color: var(--coral); font-weight: 700;">See the full list of talks and training sessions &rarr;</a></p>
     </div>
   </div>
 </section>
@@ -189,16 +246,27 @@
 <!-- BUILT FOR BARTER -->
 <section class="builds" id="builds">
   <div class="builds-inner">
-    <span class="accent-bar"></span>
-    <p class="section-label">Side projects</p>
-    <h2>Built for barter</h2>
-    <p class="builds-intro">A place to keep my coding sharp and help people out at the same time. These are real, live websites I've built for real people, each one made in exchange for a trade, an experience, or a gift.</p>
+    <h2>Websites</h2>
+    <p class="builds-intro">I build websites for small businesses. Before I design anything, I work with you to define who your customers are, what they need to know before they trust you, and what you want them to do next. Then I research, design and build the site around those answers, so it does a job for your business. Here are some of the sites I&rsquo;ve built.</p>
 
     <div class="builds-grid">
+      <a href="https://haveyoumetgannon.com/" target="_blank" rel="noopener" class="build-card">
+        <div class="build-info">
+          <div class="build-monitor">
+            <div class="build-screen">
+              <img src="images/site-gannon.jpg" alt="Have you met Gannon? website homepage" loading="lazy" />
+            </div>
+            <span class="build-stand-neck"></span>
+            <span class="build-stand-base"></span>
+          </div>
+          <h3>Have you met Gannon?</h3>
+          <p class="build-desc">Writing your own dating profile is awkward. Here your friends do it for you, with slides or a video, and a real person checks every pitch before it goes live.</p>
+          <span class="build-link">View live site &nearr;</span>
+        </div>
+      </a>
+
       <a href="https://rushtonsgame.com/" target="_blank" rel="noopener" class="build-card">
         <div class="build-info">
-          <span class="build-trade-label">Traded for</span>
-          <p class="build-trade-value">Venison &amp; a deer-stalking day for my husband</p>
           <div class="build-monitor">
             <div class="build-screen">
               <img src="images/site-rushtons.png" alt="Rushton's Game Ltd website homepage" loading="lazy" />
@@ -206,35 +274,44 @@
             <span class="build-stand-neck"></span>
             <span class="build-stand-base"></span>
           </div>
-          <span class="build-built-label">I built</span>
           <h3>Rushton's Game Ltd</h3>
-          <p class="build-desc">A dark, appetite-led site for a wild-game butcher. Field to fork, no factory farms.</p>
+          <p class="build-desc">James stalks and butchers his own venison, and customers need to trust where their meat comes from. The site tells his story, shows his qualifications and makes it easy to ask about meat or a butchery experience.</p>
           <span class="build-link">View live site &nearr;</span>
+        </div>
+      </a>
+
+      <a href="https://magicpictures.lovable.app/" target="_blank" rel="noopener" class="build-card">
+        <div class="build-info">
+          <div class="build-monitor">
+            <div class="build-screen">
+              <img src="images/site-magicpictures.jpg" alt="The Magic Pictures home screen: a crayon-drawn meadow with a bear reading a book, a rabbit and a castle" loading="lazy" />
+            </div>
+            <span class="build-stand-neck"></span>
+            <span class="build-stand-base"></span>
+          </div>
+          <h3>Magic Pictures</h3>
+          <p class="build-desc">A five-year-old has stories in her head before she can write them down. Magic Pictures uses AI to turn the stories she tells into a picture book of her own.</p>
+          <span class="build-link">Try it yourself &nearr;</span>
         </div>
       </a>
 
       <a href="https://cherrythecelebrant.com/" target="_blank" rel="noopener" class="build-card">
         <div class="build-info">
-          <span class="build-trade-label">Traded for</span>
-          <p class="build-trade-value">My wedding ceremony</p>
           <div class="build-monitor">
             <div class="build-screen">
-              <img src="images/cherry-cover.jpg" alt="Cherry the Celebrant website, the About Cherry section" loading="lazy" />
+              <img src="images/site-cherry-talk.jpg" alt="Cherry the Celebrant website: a black Let's Talk section above a red footer" loading="lazy" />
             </div>
             <span class="build-stand-neck"></span>
             <span class="build-stand-base"></span>
           </div>
-          <span class="build-built-label">I built</span>
           <h3>Cherry the Celebrant</h3>
-          <p class="build-desc">A bold, characterful site for an independent celebrant. Weddings, funerals and everything in between.</p>
+          <p class="build-desc">When you are planning a wedding or a funeral, you want to know who will be standing at the front. Cherry&rsquo;s site shows her style, sets out her ceremonies and prices, and leads to a free consultation.</p>
           <span class="build-link">View live site &nearr;</span>
         </div>
       </a>
 
       <a href="https://nass84.github.io/EmmasWebsite/" target="_blank" rel="noopener" class="build-card">
         <div class="build-info">
-          <span class="build-trade-label">A gift for</span>
-          <p class="build-trade-value">A friend starting her own practice</p>
           <div class="build-monitor">
             <div class="build-screen">
               <img src="images/site-eob.png" alt="EOB Counselling website homepage" loading="lazy" />
@@ -242,93 +319,36 @@
             <span class="build-stand-neck"></span>
             <span class="build-stand-base"></span>
           </div>
-          <span class="build-built-label">I built</span>
           <h3>EOB Counselling</h3>
-          <p class="build-desc">A calm, reassuring site for a counsellor launching her own practice, a birthday gift built with heart.</p>
+          <p class="build-desc">Contacting a counsellor for the first time can feel like a big step. The site explains how Emma works, what she helps with and what it costs, so booking a session feels smaller.</p>
           <span class="build-link">View live site &nearr;</span>
         </div>
       </a>
 
-      <div class="build-card build-card--locked" data-modal="ambers-modal" role="button" tabindex="0" aria-haspopup="dialog">
+      <a href="https://www.dementiabarberco.com/" target="_blank" rel="noopener" class="build-card">
         <div class="build-info">
-          <span class="build-trade-label">A gift for</span>
-          <p class="build-trade-value">My niece's 5th birthday</p>
           <div class="build-monitor">
             <div class="build-screen">
-              <img src="images/site-ambers.jpeg" alt="Amber's Magic Pictures homepage" loading="lazy" />
+              <img src="images/site-dementia-barber.jpg" alt="The Dementia Barber Co. website homepage" loading="lazy" />
             </div>
             <span class="build-stand-neck"></span>
             <span class="build-stand-base"></span>
           </div>
-          <span class="build-built-label">I built</span>
-          <h3>Amber's Magic Pictures</h3>
-          <p class="build-desc">A playful AI storybook maker that lets her tell her own stories and illustrate them with her own magic pictures.</p>
-          <span class="build-link build-link--locked">Ask to see it &nearr;</span>
+          <h3>The Dementia Barber Co.</h3>
+          <p class="build-desc">Families and care homes need a barber they can trust with someone living with dementia. The site explains the dementia-safe approach, from no live blades to a kit that sparks memories, and takes bookings for care home and home visits.</p>
+          <span class="build-link">View live site &nearr;</span>
         </div>
-      </div>
+      </a>
     </div>
+    <p class="builds-after"><a href="#contact">Tell me about your business &rarr;</a></p>
   </div>
 </section>
 
-<!-- SPEAKING -->
-<section class="speaking" id="speaking">
-  <div class="speaking-inner">
-    <span class="accent-bar"></span>
-    <p class="section-label">Speaking &amp; training</p>
-    <h2>Conferences and training</h2>
-
-    <div class="speaking-grid">
-      <div class="talk-card talk-card--highlight">
-        <span class="talk-venue">UK Parliament</span>
-        <h3>Winning Homeless Prototype</h3>
-        <p>Presented hackathon-winning research and prototype to MPs.</p>
-        <span class="talk-date">March 2026</span>
-      </div>
-      <div class="talk-card talk-card--highlight">
-        <span class="talk-venue">One Tech World</span>
-        <h3>Future of UX: Designing at the Speed of AI</h3>
-        <p>Main stage speaker on AI-driven development.</p>
-        <span class="talk-date">March 2026</span>
-      </div>
-      <div class="talk-card">
-        <span class="talk-venue">Tech Mids</span>
-        <h3>Designing at the Speed of AI Powered Developers</h3>
-        <p>Full-stack developer conference.</p>
-        <span class="talk-date">November 2025</span>
-      </div>
-      <div class="talk-card">
-        <span class="talk-venue">Birmingham University</span>
-        <h3>Guest Lecturer &amp; Mentor</h3>
-        <p>AI tools for UX. Also selected as summer programme mentor.</p>
-        <span class="talk-date">2025</span>
-      </div>
-      <div class="talk-card">
-        <span class="talk-venue">NHS All Hands</span>
-        <h3>Women in Tech &amp; AI Productivity</h3>
-        <p>300+ attendees.</p>
-        <span class="talk-date">December 2024</span>
-      </div>
-      <div class="talk-card">
-        <span class="talk-venue">UX Scotland</span>
-        <h3>AI for User-Centred Design</h3>
-        <p>100+ attendees. Practical AI in UX research and design.</p>
-        <span class="talk-date">May 2024</span>
-      </div>
-    </div>
-
-    <div class="speaking-also">
-      <p>Also spoken at: <strong>ShropGeek</strong>, <strong>Women in Tech Birmingham</strong>, <strong>Product Leaders Lab</strong>, <strong>BrUXm</strong>, <strong>ElevatHER</strong>, <strong>Women in GovTech</strong>, and delivered AI training for <strong>Barnardos</strong>, <strong>Anawim</strong>, <strong>The Luca Foundation</strong>, <strong>JW3</strong>, and <strong>School of Code</strong>.</p>
-      <p style="margin-top: 12px;"><a href="https://docs.google.com/document/d/10M9xsHGH_og2JIDMyWuS3mm92mXUmKn-/edit" target="_blank" rel="noopener" style="color: var(--coral); font-weight: 700;">See the full list of talks and training sessions &rarr;</a></p>
-    </div>
-  </div>
-</section>
 
 
 <!-- REVIEWS -->
 <section class="reviews" id="reviews">
   <div class="reviews-inner">
-    <span class="accent-bar"></span>
-    <p class="section-label">Kind words</p>
     <h2>From people I've worked with</h2>
   </div>
   <div class="marquee-wrapper">
@@ -383,17 +403,6 @@
     <span class="footer-copy">&copy; 2026</span>
   </div>
 </footer>
-
-<!-- AMBERS ACCESS MODAL -->
-<div class="modal-overlay" id="ambers-modal" aria-hidden="true">
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="ambers-modal-title">
-    <button class="modal-close" type="button" aria-label="Close">&times;</button>
-    <div class="modal-spark">&#10024;</div>
-    <h3 id="ambers-modal-title">Ask Amber's permission first</h3>
-    <p>Amber's Magic Pictures runs on live AI credits, so it's kept private, just for Amber and friends. Want a peek behind the curtain? Email Becki and she'll show you around.</p>
-    <a class="btn-primary" href="mailto:beckifloyd@gmail.com?subject=Can%20I%20see%20Amber's%20Magic%20Pictures%3F&body=Hi%20Becki%2C%0A%0AI%20saw%20Amber's%20Magic%20Pictures%20on%20your%20portfolio%20and%20I'd%20love%20a%20look.%20Could%20you%20show%20me%20around%3F%0A%0AThanks!">Email Becki to ask</a>
-  </div>
-</div>
 
 <script src="main.js?v=2"></script>
 </body>
