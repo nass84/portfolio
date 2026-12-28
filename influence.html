@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Influence onboarding redesign – Case study | Becki Floyd</title>
+  <meta name="description" content="Research and onboarding design for Voxpopme's paid video survey app: finding out why new users left before they earned anything, then designing a first experience that proves the app is real before it asks for anything." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="case-study.css?v=6" />
+</head>
+<body>
+
+<div class="cs-bar"></div>
+
+<nav id="nav">
+  <a href="/" class="nav-logo">Becki Floyd</a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/#work">Work</a></li>
+    <li><a href="/#contact" class="nav-cta">Get in touch</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<article class="case-study">
+  <header class="cs-header">
+    <a href="/#work" class="cs-back">&larr; Back to work</a>
+    <h1>Influence: redesigning onboarding for a paid video survey app</h1>
+    <p class="cs-subtitle">I led the research and onboarding design for Voxpopme's participant app, finding out why new users left before they earned anything, then designing a first experience that proves the app is real before it asks for anything.</p>
+  </header>
+
+  <div class="cs-meta">
+    <div class="cs-meta-item">
+      <div class="cs-meta-label">Role</div>
+      <div class="cs-meta-value">UX Designer &amp; Researcher, working with the Influence app team</div>
+    </div>
+    <div class="cs-meta-item">
+      <div class="cs-meta-label">Company</div>
+      <div class="cs-meta-value">Voxpopme</div>
+    </div>
+    <div class="cs-meta-item">
+      <div class="cs-meta-label">Timeline</div>
+      <div class="cs-meta-value">October 2025 to April 2026</div>
+    </div>
+    <div class="cs-meta-item">
+      <div class="cs-meta-label">Disciplines</div>
+      <div class="cs-meta-value">User research &middot; Product analytics &middot; Onboarding design &middot; Prototype testing</div>
+    </div>
+  </div>
+
+  <div class="cs-tldr reveal">
+    <div class="cs-tldr-label">The short version</div>
+    <p>Influence is the app people use to take part in Voxpopme research. They record short videos answering questions from brands, and they get paid.</p>
+    <p>People were downloading it, signing up and leaving. I combined product analytics, video research with real users and a screen-by-screen audit to find out why. The answer was not the interface. People liked the interface. They were leaving because they skipped an optional profile, never got matched to surveys, and never earned enough to cash out.</p>
+    <p>I redesigned onboarding around that finding. It shipped as part of a full app redesign built by the app team. After launch, the share of new users recording a first video rose from 38% to 51%.</p>
+  </div>
+
+  <div class="cs-content">
+
+    <section class="cs-section reveal" id="problem">
+      <div class="cs-sec-label"><span class="cs-sec-num">1</span> The problem</div>
+      <h2>People signed up, then disappeared</h2>
+      <p class="cs-lead">New users struggled to understand and trust the app during sign-up. They were asked for personal details on a screen with no branding and no explanation of what they were signing up for. Many left before they finished.</p>
+      <p>That mattered beyond the app. Fewer active participants means fewer people available to answer research questions, which slows down every study a customer runs.</p>
+      <div class="cs-photo-pair">
+        <figure>
+          <img src="images/influence-before-signin.png" alt="The old Influence first screen: a blank page with email and password fields, a log in button and a register link" style="height:520px;object-fit:contain;background:var(--cream)" loading="lazy" />
+          <figcaption>The old first screen. A login form, no explanation, no proof.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/influence-before-question.png" alt="The old Influence screen for a first video question, with a block of instructions, a response status, usage information and a task list" style="height:520px;object-fit:contain;background:var(--cream)" loading="lazy" />
+          <figcaption>The old screen for a first video question.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="cs-section reveal" id="research">
+      <div class="cs-sec-label"><span class="cs-sec-num">2</span> The research</div>
+      <h2>Three kinds of evidence, one root cause</h2>
+      <p class="cs-lead">I did not want to redesign screens based on a hunch, so I used three sources and looked for where they agreed.</p>
+
+      <div class="research-grid">
+        <div class="research-card">
+          <div class="research-group">Source 1</div>
+          <h4>The audit</h4>
+          <p>I went through the live app as a new user, screen by screen, with the developers. Every screen got three kinds of note: my UX opinion, a question for the developers, and a follow-up. That gave me the reasons behind decisions that looked odd from the outside, and a list of bugs to fix.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-group">Source 2</div>
+          <h4>The analytics</h4>
+          <p>I used Mixpanel to follow new users from registration to cash out, and to compare people who completed their profile with people who did not.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-group">Source 3</div>
+          <h4>The people</h4>
+          <p>I ran video studies with existing Influence users and with people who use other survey apps. I asked what they liked, what frustrated them and what would make them trust a paid survey app. I used the videos to build a persona grounded in real quotes.</p>
+        </div>
+      </div>
+
+      <div class="cs-stat-strip">
+        <div class="cs-stat"><div class="cs-stat-num">33%</div><div class="cs-stat-lab">of new users completed their profile by December 2025, down from 50% at the start of the year</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">76%</div><div class="cs-stat-lab">of people who started the profile finished it</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">96%</div><div class="cs-stat-lab">of users with an incomplete profile churned</div></div>
+      </div>
+
+      <p>The second number is the one that changed the project. The profile form was not the problem. People never reached it.</p>
+      <!-- IMAGE TO ADD: the research synthesis slide showing the profile complete and incomplete comparison. Caption: Six months of registrations, split by whether the profile was finished. -->
+    </section>
+
+    <section class="cs-section reveal" id="findings">
+      <div class="cs-sec-label"><span class="cs-sec-num">3</span> The findings</div>
+      <h2>We asked before we proved</h2>
+      <p class="cs-lead">Three findings came out of the research.</p>
+
+      <div class="cs-rows">
+        <div class="cs-row">
+          <div class="cs-row-head">No trust signals</div>
+          <div class="cs-row-body">The app asked for a name, email and date of birth before showing any proof that it pays. Users of other survey apps told me they had been burned before. They arrive expecting a scam.</div>
+        </div>
+        <div class="cs-row">
+          <div class="cs-row-head">The profile was optional, and it should not have been</div>
+          <div class="cs-row-body">Brands target surveys by demographics. Skip the profile and nothing matches. Users saw an empty list and assumed the app was dead.</div>
+        </div>
+        <div class="cs-row">
+          <div class="cs-row-head">No clear path to payment</div>
+          <div class="cs-row-body">People download the app to earn money. Most earned a few pounds, never reached the cash out threshold, and left believing they would never be paid.</div>
+        </div>
+      </div>
+
+      <p>Each one fed the next. No trust meant a skipped profile. A skipped profile meant no surveys. No surveys meant no payout. No payout confirmed the suspicion they arrived with.</p>
+      <p>One more thing the research told me: existing users rated the app highly for ease of use. So this was never a job of making it prettier. It was a job of getting people to the point where the app could work for them.</p>
+
+      <figure class="cs-photo" style="max-width:440px;margin-left:auto;margin-right:auto">
+        <video src="images/influence-research.mp4" poster="images/influence-research-cover.jpg" controls playsinline preload="metadata"></video>
+        <figcaption>A short showreel of what existing users love about Influence.</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-section reveal" id="constraints">
+      <div class="cs-sec-label"><span class="cs-sec-num">4</span> The constraints</div>
+      <h2>Designing inside the rules</h2>
+      <p class="cs-lead">My first idea was to let people record a video before creating an account, so they could feel the product straight away. The developers explained why that could not happen. A verified email, date of birth and location have to exist before any video is uploaded, for security and legal reasons.</p>
+      <p>That conversation was more useful than the idea. Email verification sent people out of the app, into their inbox, onto a website and back again. We agreed to replace that with a six-digit code entered inside the app.</p>
+      <p>I also found the existing pink buttons failed colour contrast standards, so the redesign had to meet WCAG AA.</p>
+    </section>
+
+    <section class="cs-section reveal" id="design">
+      <div class="cs-sec-label"><span class="cs-sec-num">5</span> The design</div>
+      <h2>Prove it, then ask</h2>
+      <p class="cs-lead">The flow went through several versions. The biggest change came from the data. An early version left the profile out to keep sign-up short. Once Mixpanel showed that the profile decided whether someone ever got a survey, it went back in.</p>
+
+      <div class="cs-flow">
+        <div class="cs-flow-step"><div class="cs-flow-n">01</div><h4>Show the value</h4><p>What the app is, what you earn, how long it takes.</p></div>
+        <div class="cs-flow-arrow">&rarr;</div>
+        <div class="cs-flow-step"><div class="cs-flow-n">02</div><h4>Show the proof</h4><p>Real users on video saying it pays.</p></div>
+        <div class="cs-flow-arrow">&rarr;</div>
+        <div class="cs-flow-step"><div class="cs-flow-n">03</div><h4>Sign up</h4><p>Only what is needed, with a code in the app.</p></div>
+        <div class="cs-flow-arrow">&rarr;</div>
+        <div class="cs-flow-step"><div class="cs-flow-n">04</div><h4>Earn straight away</h4><p>A first paid video question, then the profile questions that unlock more.</p></div>
+      </div>
+
+      <div class="cs-rows">
+        <div class="cs-row">
+          <div class="cs-row-head">Testimonials before sign-up</div>
+          <div class="cs-row-body">Social proof was the deciding factor for the people I spoke to, so it comes before any form.</div>
+        </div>
+        <div class="cs-row">
+          <div class="cs-row-head">A first paid question on day one</div>
+          <div class="cs-row-body">One quick win tells a new user more than any explainer screen.</div>
+        </div>
+        <div class="cs-row">
+          <div class="cs-row-head">Recording tips before the first video</div>
+          <div class="cs-row-body">Rejected videos were a common frustration. Setting expectations first reduces them.</div>
+        </div>
+        <div class="cs-row">
+          <div class="cs-row-head">Profile inside onboarding</div>
+          <div class="cs-row-body">One question per screen, tap to answer, with a plain explanation of why each one is asked.</div>
+        </div>
+      </div>
+
+      <p>I also recommended lowering the cash out threshold, because proof of payment builds more trust than a promise of it.</p>
+      <div class="cs-photo-pair">
+        <figure>
+          <img src="images/influence-after-welcome.png" alt="The new Influence first screen: Share opinions, get paid, with the amount paid out, member numbers, a first question worth $0.50 and a Start Earning button" style="height:520px;object-fit:contain;background:var(--cream)" loading="lazy" />
+          <figcaption>The new first screen. What you earn and proof it pays, before any form.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/influence-after-earnings.png" alt="The new Influence home screen showing total earnings of $0.50, a wallet button and a survey matched to the user" style="height:520px;object-fit:contain;background:var(--cream)" loading="lazy" />
+          <figcaption>The new flow ends at first earnings and a matched survey.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="cs-section reveal" id="testing">
+      <div class="cs-sec-label"><span class="cs-sec-num">6</span> Testing</div>
+      <h2>Tested with the people who use it</h2>
+      <p class="cs-lead">I built a clickable prototype and tested it with Influence users across the US, UK, Canada and Australia, aged 19 to 76.</p>
+      <p>The flow held up. People described it as simple and easy to follow, and the video testimonials were one of the most praised parts. No critical blockers came up.</p>
+      <p>They also told me what was wrong. The black and white prototype felt plain. Some testimonial videos ran too long. A few people were not sure when they had finished.</p>
+      <p>So I tested colour properly. I built four colour versions and showed them in a random order to each person, so the first one seen did not win by default. The result was an even split, with the existing brand pink slightly ahead. We kept the pink, and I ran contrast checks on the light and dark mode versions.</p>
+      <figure class="cs-photo">
+        <img src="images/influence-colour-options.png" alt="The dashboard in four colour versions: purple, green, red and blue" loading="lazy" />
+        <figcaption>Four colour directions, shown in a random order to avoid bias.</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-section reveal" id="outcome">
+      <div class="cs-sec-label"><span class="cs-sec-num">7</span> Outcome</div>
+      <h2>More people recording, sooner</h2>
+      <p class="cs-lead">The new onboarding shipped as part of a full redesign of the app, led and built by the Influence app team. These results belong to that whole piece of work.</p>
+
+      <div class="cs-stat-strip">
+        <div class="cs-stat"><div class="cs-stat-num">51%</div><div class="cs-stat-lab">of new users recording a first video, up from 38%</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">96%</div><div class="cs-stat-lab">of started recordings completed</div></div>
+        <div class="cs-stat"><div class="cs-stat-num">104</div><div class="cs-stat-lab">of 167 users gave positive feedback on the new design, with 7 negative</div></div>
+      </div>
+
+      <p>Users described the new design as modern, clean and easier to use.</p>
+      <p>The same study gave me the next job. Two thirds of people did not know they could switch between light and dark mode, and a quarter asked for more ways to personalise the app. I designed a personalisation feature in response and handed it to the app team.</p>
+
+      <figure class="cs-photo">
+        <img src="images/influence-personalisation.png" alt="Three screens from the personalisation prototype: choosing a theme colour, choosing a font, and dark mode" loading="lazy" />
+        <figcaption>The personalisation prototype: choose a theme colour, choose a font, switch to dark mode.</figcaption>
+      </figure>
+    </section>
+
+    <div class="dark-box reveal">
+      <h3>What I learned</h3>
+      <p>The most useful number in this project was the one that told me what not to redesign. Three quarters of people who started the profile finished it. Without that, I would have spent weeks improving a form that already worked.</p>
+      <p>Talking to the developers early saved me from designing something that could never ship. The constraints were not obstacles. They were information I did not have yet.</p>
+      <p>And the people using the app were right about things I had missed. They wanted colour. They wanted shorter videos. They wanted to know when they were done. Research that only confirms your design is not finished.</p>
+    </div>
+
+    <div class="cs-nav">
+      <a href="nhs.html" class="btn-primary">Next: AI training and adoption in the NHS &rarr;</a>
+      <a href="/#work" class="btn-outline">All case studies</a>
+    </div>
+
+  </div>
+</article>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-name">Becki Floyd</span>
+    <span class="footer-copy">&copy; 2026</span>
+  </div>
+</footer>
+
+<div class="cs-bar"></div>
+
+<script src="main.js?v=2"></script>
+</body>
+</html>

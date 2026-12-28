@@ -1274,3 +1274,61 @@ footer {
 .training .speaking-also { margin-top: 32px; }
 .work h2, .builds h2, .speaking h2, .reviews h2 { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) { .brings-list i { transition: none; } }
+
+/* Phones: bring the hero and body text down a size so less scrolling is needed. */
+@media (max-width: 480px) {
+  .hero-content h1 { font-size: 28px; }
+  .hero-desc { font-size: 17px; line-height: 1.5; margin-bottom: 22px; }
+  .brings { font-size: 22px; }
+  .brings-list a { font-size: 16px; padding: 6px 0; }
+  .section-intro { font-size: 16px; line-height: 1.65; }
+  .case-info h3 { font-size: 20px; }
+  .about p { font-size: 16px; }
+}
+
+/* ══ HERO: a greeting, one line about Becki ending in the question, then each answer as a row ══ */
+.hero--ask .hero-inner { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); min-height: 560px; }
+.hero--ask .hero-image { order: -1; }
+.hero--ask .hero-content { padding: 56px 0 56px 64px; }
+.hero--ask .hero-content h1 { font-size: clamp(44px, 4.6vw, 64px); line-height: 1; margin-bottom: 18px; }
+.hero-intro { font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.5; color: var(--text); max-width: 30em; margin-bottom: 26px; }
+.hero--ask .brings-list { gap: 0; border-top: 2px solid var(--navy); }
+.hero--ask .brings-list a { grid-template-columns: 18px minmax(0, 1fr) auto; gap: 16px; padding: 15px 4px 15px 0; font-size: clamp(17px, 1.5vw, 20px); font-weight: 700; border-bottom: 1px solid var(--border); position: relative; isolation: isolate; transition: padding 0.2s ease; }
+.hero--ask .brings-list a::before { content: ''; position: absolute; inset: 0; background: var(--cream); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease; z-index: -1; }
+.hero--ask .brings-list a::after { content: '\2192'; font-weight: 700; color: var(--coral); transition: transform 0.2s ease; }
+.hero--ask .brings-list span { text-decoration: none; }
+.hero--ask .brings-list a:hover, .hero--ask .brings-list a:focus-visible { padding-left: 14px; }
+.hero--ask .brings-list a:hover::before, .hero--ask .brings-list a:focus-visible::before { transform: scaleX(1); }
+.hero--ask .brings-list a:hover::after, .hero--ask .brings-list a:focus-visible::after { transform: translateX(6px); }
+.hero--ask .brings-list a:hover i, .hero--ask .brings-list a:focus-visible i { transform: none; }
+.hero--ask .hero-image-wrapper { min-height: 560px; }
+/* On wide screens the mosaic and Becki run out to the left edge of the window. */
+@media (min-width: 1201px) {
+  .hero--ask .hero-image-wrapper { width: auto; margin-left: calc((1200px - 100vw) / 2); }
+}
+@media (max-width: 1024px) {
+  .hero--ask .hero-content { padding: 40px 24px 40px 32px; }
+  .hero--ask .hero-image-wrapper { min-height: 480px; }
+}
+@media (max-width: 768px) {
+  .hero--ask .hero-inner { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero--ask .hero-image-wrapper { min-height: 230px; height: 230px; }
+  .hero--ask .hero-image-wrapper img { max-width: 210px; }
+  .hero--ask .hero-content { padding: 28px 24px 36px; }
+  .hero--ask .hero-content h1 { font-size: 34px; margin-bottom: 12px; }
+  .hero-intro { font-size: 17px; margin-bottom: 20px; }
+  .hero--ask .brings-list a { font-size: 16px; padding: 14px 2px 14px 0; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .hero--ask .brings-list a, .hero--ask .brings-list a::before, .hero--ask .brings-list a::after { transition: none; } }
+
+/* About: below desktop width the reading picture squeezed the text into a thin column, so it is dropped. */
+@media (max-width: 1024px) {
+  .about-main { grid-template-columns: minmax(0, 1fr); }
+  .about-award-image { display: none; }
+}
+
+/* Awards: same as About, the picture is dropped below desktop width so the list gets the full width. */
+@media (max-width: 1024px) {
+  .awards-strip-inner { grid-template-columns: minmax(0, 1fr); }
+  .awards-image { display: none; }
+}

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=19" />
 </head>
 <body>
 
@@ -41,23 +41,22 @@
 </div>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero hero--ask">
   <div class="hero-inner">
-    <div class="hero-image">
-      <div class="hero-image-wrapper mosaic-bg">
-        <img src="images/bitmoji-hero.png" alt="Becki Floyd waving" />
-      </div>
-    </div>
     <div class="hero-content">
-      <h1>BECKI FLOYD</h1>
-      <p class="hero-desc">Award-winning UX designer &amp; AI trainer bridging human-centred design with AI-powered delivery.</p>
-      <h2 class="brings" id="brings">What brings you here?</h2>
+      <h1>Becki Floyd</h1>
+      <p class="hero-intro">I&rsquo;m an award-winning UX designer with a love of AI. I design products, train teams, give talks and build websites. <span id="brings">What brings you here today?</span></p>
       <ul class="brings-list" aria-labelledby="brings">
-        <li><a href="#work" style="--c: var(--coral)"><i></i><span>I need a designer for an AI product</span></a></li>
+        <li><a href="#work" style="--c: var(--coral)"><i></i><span>I need a designer for a product</span></a></li>
         <li><a href="#training" style="--c: var(--navy)"><i></i><span>My team needs to learn AI</span></a></li>
         <li><a href="#speaking" style="--c: #FFC107"><i></i><span>I&rsquo;m looking for a speaker</span></a></li>
         <li><a href="#builds" style="--c: var(--orange)"><i></i><span>I need a website for my business</span></a></li>
       </ul>
+    </div>
+    <div class="hero-image">
+      <div class="hero-image-wrapper mosaic-bg">
+        <img src="images/bitmoji-hero.png" alt="Becki Floyd waving" />
+      </div>
     </div>
   </div>
 </section>
@@ -131,7 +130,7 @@
     <div class="case-studies">
       <a href="compass.html" class="case-card">
         <div class="case-image">
-          <img src="images/Compass-case-study.jpeg" alt="Designing Compass, an agentic AI research partner" style="object-fit:cover" />
+          <img src="images/card-compass.jpg?v=2" alt="Compass answers shown as cards of charts and customer video, with the words All based on customer truth" style="object-fit:cover" />
         </div>
         <div class="case-info">
           <h3>Designing Compass, an AI research partner people keep coming back to.</h3>
@@ -139,10 +138,20 @@
           <span class="case-link">Read case study</span>
         </div>
       </a>
+      <a href="influence.html" class="case-card">
+        <div class="case-image">
+          <img src="images/card-influence.jpg" alt="Two screens from the redesigned Influence app" style="object-fit:cover" />
+        </div>
+        <div class="case-info">
+          <h3>Influence: turning downloads into first videos.</h3>
+          <p>Research and onboarding design for Voxpopme&rsquo;s paid video survey app, where most new users signed up and then disappeared. New users recording a first video rose from 38% to 51%.</p>
+          <span class="case-link">Read case study</span>
+        </div>
+      </a>
 
       <a href="ai-design.html" class="case-card">
         <div class="case-image">
-          <img src="images/bitmoji-books.png" alt="Redefining what one designer can ship with Claude" style="object-fit:contain;padding:32px" />
+          <img src="images/grok-bot-stack.png" alt="My Grok Bot Stack: a team manager bot and six specialist bots" style="object-fit:contain;background:#f8f8f8" />
         </div>
         <div class="case-info">
           <h3>How one designer keeps pace with a team building at AI speed.</h3>
@@ -153,7 +162,7 @@
 
       <a href="hackathon.html" class="case-card">
         <div class="case-image">
-          <img src="images/bitmoji-parliament.png" alt="MATCH: built in 48 hours, taken to Parliament" style="object-fit:cover" />
+          <img src="images/match-stage.jpeg" alt="Presenting MATCH on stage at the hackathon" style="object-fit:cover" />
         </div>
         <div class="case-info">
           <h3>MATCH: built in 48 hours, taken to Parliament.</h3>
@@ -211,7 +220,7 @@
         <img src="images/photo-stage.jpg" alt="Becki presenting at Tech Mids in a cinema, beside a slide that reads: When AI can build in minutes, how does UX keep up with developers powered by it?" loading="lazy" />
       </figure>
       <figure class="talk-photo">
-        <img src="images/match-stage.jpeg" alt="Becki and the MATCH team presenting on stage to a full auditorium at the Think Tank" loading="lazy" />
+        <img src="images/speaking-ai-tools.jpg" alt="Becki Floyd beside a screen showing her talk, Using AI tools for user-centered design" loading="lazy" style="object-position:50% 38%" />
       </figure>
     </div>
     <ul class="event-list" aria-label="Talks">
@@ -346,10 +355,12 @@
 <!-- REVIEWS -->
 <section class="reviews" id="reviews">
   <div class="reviews-inner">
-    <h2>From people I've worked with</h2>
+    <h2>What people say</h2>
   </div>
   <div class="marquee-wrapper">
     <div class="marquee-track" id="marquee-track">
+      <div class="review-card"><blockquote>"Excellent content and very engaging talk. The other speakers and I were in awe of how many live demos you included."</blockquote><div class="reviewer"><div class="reviewer-avatar">KF</div><div class="reviewer-info"><strong>Katja Forbes</strong><span>Global keynote speaker</span></div></div></div>
+      <div class="review-card"><blockquote>"Thank you for delivering such a great talk! It was really engaging, and has sparked some super actionable ideas for me on how I can take this forward in my day to day."</blockquote><div class="reviewer"><div class="reviewer-avatar">KJ</div><div class="reviewer-info"><strong>Kerry Johnstone</strong><span>UX Researcher</span></div></div></div>
       <div class="review-card"><blockquote>"Becki was a delight to work with. She was open, engaged, self-assured and proactive. Her approachable style put the team and our stakeholders at ease, and fostered a very collaborative relationship."</blockquote><div class="reviewer"><div class="reviewer-avatar">KM</div><div class="reviewer-info"><strong>Katherine McNicol</strong><span>Scottish Government</span></div></div></div>
       <div class="review-card"><blockquote>"Becki has demonstrated exceptional commitment. Her unwavering desire to contribute positively to the world, combined with her aptitude and eagerness to embrace new knowledge, makes her a tremendous asset to any team."</blockquote><div class="reviewer"><div class="reviewer-avatar">JN</div><div class="reviewer-info"><strong>James Nunnerley</strong><span>The Access Group</span></div></div></div>
       <div class="review-card"><blockquote>"Becki's proactive and empathetic approach, combined with her knack for efficiency and leadership in organisational initiatives, makes her an asset in any project management or leadership role."</blockquote><div class="reviewer"><div class="reviewer-avatar">CG</div><div class="reviewer-info"><strong>Casey Griffiths</strong><span>Landmark Information Group</span></div></div></div>
