@@ -1287,13 +1287,14 @@ footer {
 }
 
 /* ══ HERO: a greeting, one line about Becki ending in the question, then each answer as a row ══ */
-.hero--ask .hero-inner { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); min-height: 560px; }
+.hero--ask .hero-inner { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); min-height: 660px; }
 .hero--ask .hero-image { order: -1; }
-.hero--ask .hero-content { padding: 56px 0 56px 64px; }
-.hero--ask .hero-content h1 { font-size: clamp(44px, 4.6vw, 64px); line-height: 1; margin-bottom: 18px; }
-.hero-intro { font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.5; color: var(--text); max-width: 30em; margin-bottom: 26px; }
+.hero--ask .hero-content { padding: 72px 0 72px 64px; }
+.hero--ask .hero-content h1 { font-size: clamp(44px, 4.6vw, 64px); line-height: 1; margin-bottom: 26px; }
+.hero-intro { font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; line-height: 1.5; color: var(--text); max-width: 30em; margin-bottom: 20px; }
+.hero-intro #brings { display: block; margin-top: 30px; }
 .hero--ask .brings-list { gap: 0; border-top: 2px solid var(--navy); }
-.hero--ask .brings-list a { grid-template-columns: 18px minmax(0, 1fr) auto; gap: 16px; padding: 15px 4px 15px 0; font-size: clamp(17px, 1.5vw, 20px); font-weight: 700; border-bottom: 1px solid var(--border); position: relative; isolation: isolate; transition: padding 0.2s ease; }
+.hero--ask .brings-list a { grid-template-columns: 18px minmax(0, 1fr) auto; gap: 16px; padding: 20px 4px 20px 0; font-size: clamp(17px, 1.5vw, 20px); font-weight: 700; border-bottom: 1px solid var(--border); position: relative; isolation: isolate; transition: padding 0.2s ease; }
 .hero--ask .brings-list a::before { content: ''; position: absolute; inset: 0; background: var(--cream); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease; z-index: -1; }
 .hero--ask .brings-list a::after { content: '\2192'; font-weight: 700; color: var(--coral); transition: transform 0.2s ease; }
 .hero--ask .brings-list span { text-decoration: none; }
@@ -1301,7 +1302,7 @@ footer {
 .hero--ask .brings-list a:hover::before, .hero--ask .brings-list a:focus-visible::before { transform: scaleX(1); }
 .hero--ask .brings-list a:hover::after, .hero--ask .brings-list a:focus-visible::after { transform: translateX(6px); }
 .hero--ask .brings-list a:hover i, .hero--ask .brings-list a:focus-visible i { transform: none; }
-.hero--ask .hero-image-wrapper { min-height: 560px; }
+.hero--ask .hero-image-wrapper { min-height: 660px; }
 /* On wide screens the mosaic and Becki run out to the left edge of the window. */
 @media (min-width: 1201px) {
   .hero--ask .hero-image-wrapper { width: auto; margin-left: calc((1200px - 100vw) / 2); }
@@ -1316,7 +1317,8 @@ footer {
   .hero--ask .hero-image-wrapper img { max-width: 210px; }
   .hero--ask .hero-content { padding: 28px 24px 36px; }
   .hero--ask .hero-content h1 { font-size: 34px; margin-bottom: 12px; }
-  .hero-intro { font-size: 17px; margin-bottom: 20px; }
+  .hero-intro { font-size: 17px; margin-bottom: 16px; }
+  .hero-intro #brings { margin-top: 20px; }
   .hero--ask .brings-list a { font-size: 16px; padding: 14px 2px 14px 0; gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .hero--ask .brings-list a, .hero--ask .brings-list a::before, .hero--ask .brings-list a::after { transition: none; } }
@@ -1331,4 +1333,21 @@ footer {
 @media (max-width: 1024px) {
   .awards-strip-inner { grid-template-columns: minmax(0, 1fr); }
   .awards-image { display: none; }
+}
+/* Desktop: run the squares further in behind the text column so they fade out instead of stopping at a column edge */
+@media (min-width: 1025px) {
+  .hero--ask .hero-content { position: relative; z-index: 2; }
+  .hero--ask .hero-image-wrapper { width: auto; margin-right: -260px; }
+  /* Diagonal fade: the clear edge runs from the top of the name down to the waving hand. "to bottom right" puts the 50% line through this box's top-right and bottom-left corners, and the scale keeps that line while covering the whole hero. */
+  .hero--ask .hero-image-wrapper::after { inset: auto; left: 250px; right: 196px; top: 72px; height: 418px; transform: scale(3); background: linear-gradient(to bottom right, transparent 37%, rgba(255,255,255,0.45) 43%, rgba(255,255,255,0.9) 48%, #fff 50%); }
+}
+/* Case study cards: every picture box takes the 4:3 shape of the MATCH photo, so the cards are all the same height. Only where the card is two columns. */
+@media (min-width: 1025px) {
+  .case-card .case-image { aspect-ratio: 4 / 3; position: relative; }
+  .case-card .case-image img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; box-sizing: border-box; }
+}
+/* Design case studies alternate: picture right, then picture left */
+@media (min-width: 1025px) {
+  .case-card { grid-template-columns: 1fr 1fr; }
+  #work a.case-card:nth-of-type(even) .case-info { order: 0; }
 }
