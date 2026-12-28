@@ -1369,3 +1369,10 @@ footer {
   #work .case-card { flex: 0 0 86%; scroll-snap-align: start; grid-template-rows: auto 1fr; }
   #work .case-card:hover { transform: none; }
 }
+/* Phones: the Websites cards swipe sideways like the Design cards, so six cards are one screen tall */
+@media (max-width: 768px) {
+  .builds-grid { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 4px 0 12px; }
+  .builds-grid::-webkit-scrollbar { display: none; }
+  .builds-grid > .build-card { flex: 0 0 86%; scroll-snap-align: start; }
+  .builds-grid > .build-card:hover { transform: none; }
+}
