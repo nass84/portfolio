@@ -1249,10 +1249,10 @@ footer {
 .talk-photo { position: relative; margin: 0; border-radius: var(--radius-lg); overflow: hidden; background: var(--navy); min-height: 0; }
 .talk-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .talk-photo--lead, .talk-photo--wide { aspect-ratio: 16 / 9; }
+.talk-photos--after { margin-top: 48px; margin-bottom: 32px; }
+.speaking .event-list { margin-bottom: 0; }
+.talk-photo--tall img { object-position: 50% 45%; }
 .talk-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 20px 14px; background: linear-gradient(to top, rgba(26, 39, 68, 0.9), rgba(26, 39, 68, 0)); color: #fff; font-size: 15px; font-weight: 700; line-height: 1.4; }
-.talk-question { margin: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 28px; border-radius: var(--radius-lg); background: var(--navy); color: #fff; }
-.talk-question p { font-size: clamp(19px, 1.75vw, 25px); font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
-.talk-question cite { font-size: 13px; font-style: normal; font-weight: 600; color: #FFC107; }
 @media (max-width: 768px) {
   .talk-photos { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 36px; }
   .talk-photo { aspect-ratio: 16 / 10; }
