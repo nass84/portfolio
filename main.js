@@ -43,7 +43,10 @@ const track = document.getElementById('marquee-track');
 if (track) {
   // Duplicate all cards to create seamless loop
   const cards = track.innerHTML;
+  const count = track.children.length;
   track.innerHTML = cards + cards;
+  // The second set only exists to make the loop seamless: keep it out of the accessibility tree
+  [...track.children].slice(count).forEach(card => card.setAttribute('aria-hidden', 'true'));
 }
 
 // ── Access modal (e.g. Amber's Magic Pictures) ──
