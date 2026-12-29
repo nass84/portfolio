@@ -1376,3 +1376,6 @@ footer {
   .builds-grid > .build-card { flex: 0 0 86%; scroll-snap-align: start; }
   .builds-grid > .build-card:hover { transform: none; }
 }
+
+/* Phones: two speaking photos are enough, one above the list and one below */
+@media (max-width: 768px) { .talk-photo--desktop { display: none; } }
